@@ -47,3 +47,6 @@ target/
 .m2/
 .idea/
 .chat/
+/.claude/
+/.vscode/
+/docs/log/

@@ -1,0 +1,5 @@
+Valuation Analysis of NVIDIA Corporation (NVDA)
+
+NVIDIA exhibits extraordinary financial performance, with revenue growing at a 68.3% CAGR from 2022 to 2026A, driven by explosive demand for AI computing. EBITDA surged from $11.4B in 2022 to $144.6B in 2026A, while EBITDA margins expanded from 42% to 67%. The near-term outlook remains robust, with consensus estimates projecting EBITDA of $159.8B in 2025E, $173.0B in 2026E, and $183.7B in 2027E, though revenue growth decelerates sharply from triple-digit rates to single digits.
+
+Current valuation metrics cannot be directly computed without a stock price, but the company’s market capitalization likely reflects a premium multiple given its dominant market position and high profitability. On a peer comparison basis, NVIDIA’s EBITDA dwarfs both AMD and Intel. In 2025, NVDA’s EBITDA of $86.1B is approximately 12x AMD’s $7.3B and 6x Intel’s $14.4B. This scale advantage, combined with superior margins (NVDA
